@@ -1,0 +1,30 @@
+:root {
+  --color-primary: #00843e;
+  --color-primary-light: #e6f3eb;
+  --color-accent: #e60012;
+  --color-accent-hover: #cc0010;
+  --color-bg: #f9f9f9;
+  --color-text: #333333;
+  --color-white: #ffffff;
+  --color-border: #dddddd;
+  --color-danger: #ff4d4f;
+
+  --border-radius: 8px;
+  --transition-speed: 0.2s;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family:
+    "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans",
+    Meiryo, sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.6;
+  padding-bottom: 60px; /* 下部余白を少し多めに */
+}
